@@ -388,6 +388,10 @@
         .timeline-item.right { left: 0%; }
         .timeline-item::after, .timeline-item.right::after { left: 15px; }
       }
+      /* --- HABILIDADES (copiado del PortafolioBI, aislado en #skills) --- */
+      #skills .category-title { padding: 0; background: none; border-left: 0; border-radius: 0; box-shadow: none; font-family: 'Oswald', sans-serif; font-size: 1.2rem; color: var(--clr-cold-accent); text-align: center; text-transform: uppercase; letter-spacing: 1.5px; margin: 0 0 15px 0; }
+      #skills .skill-category { background: var(--clr-bg); border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-left: 5px solid var(--clr-cold-accent); padding: 25px 30px; margin-bottom: 20px; transition: transform 0.3s ease; }
+      #skills .skill-category:hover { transform: translateX(5px); }
     </style>
 </head>
 <body>
@@ -652,42 +656,64 @@
     </section>
 <section id="skills" class="skills">
       <h2 data-translate="section.skills">Habilidades</h2>
-      <div class="skills-grid">
-        <div class="skill-item">
-          <img src="assets/images/pbilogo.png" alt="Power BI logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/FFFFFF/000000?text=PBI';">
-          <span>Power BI</span>
+      <!-- Categoría 1: Data Analytics -->
+      <div class="skill-category">
+        <h3 class="category-title" data-translate="skills.cat1">Análisis de Datos</h3>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <img src="assets/images/logomysql.png" alt="SQL logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/FFFFFF/000000?text=SQL';">
+            <span>SQL</span>
+          </div>
+          <div class="skill-item">
+            <img src="assets/images/python.png" alt="Python logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/FFFFFF/000000?text=Py';">
+            <span>Python</span>
+          </div>
+          <div class="skill-item">
+            <img src="assets/images/excelicon.png" alt="Excel logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/FFFFFF/000000?text=XLS';">
+            <span>Excel</span>
+          </div>
         </div>
-        <div class="skill-item">
-          <img src="assets/images/DAX.png" alt="DAX logo">
-          <span>DAX</span>
+      </div>
+
+      <!-- Categoría 2: Business Intelligence -->
+      <div class="skill-category">
+        <h3 class="category-title" data-translate="skills.cat2">Business Intelligence</h3>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <img src="assets/images/pbilogo.png" alt="Power BI logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/FFFFFF/000000?text=PBI';">
+            <span>Power BI</span>
+          </div>
+          <div class="skill-item">
+            <img src="assets/images/DAX.png" alt="DAX logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/2A9D8F/FFFFFF?text=DAX';">
+            <span>DAX</span>
+          </div>
+          <div class="skill-item">
+            <img src="assets/images/PQ.png" alt="Power Query logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/2A9D8F/FFFFFF?text=PQ';">
+            <span>Power Query</span>
+          </div>
+          <div class="skill-item">
+            <img src="assets/images/looker.png" alt="Looker Studio logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/FFFFFF/000000?text=LS';">
+            <span>Looker Studio</span>
+          </div>
         </div>
-        <div class="skill-item">
-          <img src="assets/images/PQ.png" alt="Power Query logo">
-          <span>Power Query</span>
-        </div>
-        <div class="skill-item">
-          <img src="assets/images/looker.png" alt="Looker Studio logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/FFFFFF/000000?text=LS';">
-          <span>Looker Studio</span>
-        </div>
-        <div class="skill-item">
-          <img src="assets/images/logomysql.png" alt="MySQL logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/FFFFFF/000000?text=SQL';">
-          <span>SQL</span>
-        </div>
-        <div class="skill-item">
-          <img src="assets/images/python.png" alt="Python logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/FFFFFF/000000?text=Py';">
-          <span>Python</span>
-        </div>
-        <div class="skill-item">
-          <img src="assets/images/excelicon.png" alt="Excel Advanced logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/FFFFFF/000000?text=XLS';">
-          <span data-translate="skill.excel">Excel avanzado</span>
-        </div>
-        <div class="skill-item">
-          <img src="assets/images/claudecode.png" alt="Claude Code logo">
-          <span data-translate="skill.ai">IA generativa aplicada (Claude Code)</span>
-        </div>
-        <div class="skill-item">
-          <img src="assets/images/n8n.png" alt="n8n logo">
-          <span data-translate="skill.n8n">Automatización de flujos (n8n)</span>
+      </div>
+
+      <!-- Categoría 3: Automation & AI -->
+      <div class="skill-category">
+        <h3 class="category-title" data-translate="skills.cat3">Automatización e IA</h3>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <img src="assets/images/IA.png" alt="AI Automation logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/E9C46A/264653?text=AI';">
+            <span data-translate="skill.aiauto">Automatización con IA</span>
+          </div>
+          <div class="skill-item">
+            <img src="assets/images/claudecode.png" alt="Claude Code logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/FFFFFF/000000?text=Claude';">
+            <span>Claude Code</span>
+          </div>
+          <div class="skill-item">
+            <img src="assets/images/n8n.png" alt="n8n logo" onerror="this.onerror=null;this.src='https://placehold.co/90x90/FFFFFF/000000?text=n8n';">
+            <span>n8n</span>
+          </div>
         </div>
       </div>
     </section>
@@ -891,12 +917,10 @@
 
       const translations = {
         en: {
+            'skills.cat1': 'Data Analytics', 'skills.cat2': 'Business Intelligence', 'skills.cat3': 'Automation & AI', 'skill.aiauto': 'AI Automation',
             'project.cta.norm': "View regulation",
             'edu.diplomado.title': "Diploma in University Teaching with Artificial Intelligence",
             'edu.diplomado.inst': "Bolivian Catholic University “San Pablo” | 2026",
-            'skill.n8n': "Workflow automation (n8n)",
-            'skill.ai': "Applied generative AI (Claude Code)",
-            'skill.excel': "Advanced Excel",
             'experience.roleNew.date': "Aug 2025 – Dec 2025",
             'experience.roleNew.date': "Aug 2025 – Nov 2025",
             'experience.roleNew.resp4': "<strong>Regulatory Management:</strong> Issued the Final Report for the formalization of the structure via Administrative Resolution and its implementation in the SUIC system.",
@@ -999,12 +1023,10 @@
             'footer.text': '© 2026 - Weimar Miranda · Public investment, tariff regulation and energy transition.',
         },
         es: {
+            'skills.cat1': 'Análisis de Datos', 'skills.cat2': 'Business Intelligence', 'skills.cat3': 'Automatización e IA', 'skill.aiauto': 'Automatización con IA',
             'project.cta.norm': "Ver norma",
             'edu.diplomado.title': "Diplomado en Docencia Universitaria con Inteligencia Artificial",
             'edu.diplomado.inst': "Universidad Católica Boliviana “San Pablo” | 2026",
-            'skill.n8n': "Automatización de flujos (n8n)",
-            'skill.ai': "IA generativa aplicada (Claude Code)",
-            'skill.excel': "Excel avanzado",
             'experience.roleNew.date': "Ago 2025 – Dic 2025",
             'experience.roleNew.date': "Ago 2025 – Nov 2025",
             'experience.roleNew.resp4': "<strong>Gestión Regulatoria:</strong> Emití el Informe Final para la formalización de la estructura mediante Resolución Administrativa y su implementación en el sistema SUIC.",
